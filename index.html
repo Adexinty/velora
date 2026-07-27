@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora | Your favourite food, delivered fast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <!-- ICON: logo-icon — small flame/droplet brand mark inside the orange circle next to "Velora". White/monochrome so it reads on the orange background. ~20x20px -->
+          <img src="images/logo-icon.svg" alt="" width="20" height="20">
+        </span>
+        <span class="logo-text">Velora</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#page-home" class="nav-link nav-home is-active">Home</a>
+        <a href="#page-restaurants" class="nav-link nav-restaurants">Restaurants</a>
+        <a href="#" class="nav-link">Categories</a>
+        <a href="#" class="nav-link">Offers</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <button class="location-pill" type="button">
+          <!-- ICON: pin — outline map-pin/location marker, used everywhere a location is shown (header, search bar). ~16x16px -->
+          <img src="icons/pin.svg" alt="" class="icon icon-pin">
+          <span>Lagos, NG</span>
+          <!-- ICON: chevron-down — small downward arrow indicating this button opens a dropdown. ~16x16px -->
+          <img src="icons/chevron-down.svg" alt="" class="icon icon-chevron">
+        </button>
+
+        <a href="#" class="sign-in">Sign In</a>
+
+        <a href="#" class="btn btn-primary">Get Started</a>
+
+        <button class="cart-btn" type="button" aria-label="Cart">
+          <!-- ICON: cart — outline shopping bag/cart icon (top right, next to the "2" badge). ~20x20px -->
+          <img src="icons/cart.svg" alt="" class="icon icon-cart">
+          <span class="cart-badge">2</span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <main>
+
+    <!-- ================= RESTAURANTS PAGE (hidden by default, shown when URL is #page-restaurants) ================= -->
+    <div id="page-restaurants" class="page">
+<section class="listing">
+      <div class="container">
+
+        <div class="listing-heading">
+          <div>
+            <p class="eyebrow eyebrow--pin">
+              <!-- ICON: pin (reused) — small location pin before the "LEKKI, LAGOS · 2.4 KM RADIUS" line. -->
+              <img src="icons/pin.svg" alt="" class="icon">
+              Lekki, Lagos &middot; 2.4 km radius
+            </p>
+            <h1 class="listing-title">Restaurants Near You</h1>
+            <p class="listing-subtitle">Discover 12 restaurants delivering to your area right now.</p>
+          </div>
+          <span class="live-pill">
+            <span class="dot dot-live"></span>
+            Live availability
+          </span>
+        </div>
+
+        <div class="listing-toolbar">
+          <div class="listing-search">
+            <img src="icons/search.svg" alt="" class="icon">
+            <input type="text" placeholder="Search restaurants, cuisines, or dishes...">
+          </div>
+          <button class="toolbar-pill toolbar-pill--active" type="button">
+            <span class="dot dot-live"></span>
+            Open Now
+          </button>
+          <button class="toolbar-pill" type="button">
+            <!-- ICON: scooter (reused) — small delivery-bike icon before "Free Delivery". -->
+            <img src="icons/scooter.svg" alt="" class="icon">
+            Free Delivery
+          </button>
+          <button class="toolbar-pill" type="button">
+            <!-- ICON: sort — small up/down sort-arrows icon before "Recommended". ~14x14px -->
+            <img src="icons/sort.svg" alt="" class="icon">
+            Recommended
+          </button>
+          <button class="toolbar-pill" type="button">
+            <!-- ICON: sliders — small filter/sliders icon before "More Filters". ~14x14px -->
+            <img src="icons/sliders.svg" alt="" class="icon">
+            More Filters
+          </button>
+        </div>
+
+        <div class="category-pills-row">
+          <button class="cat-pill cat-pill--active" type="button">
+            <!-- ICON: all-icon — small dot/target icon on the active "All" pill. ~14x14px -->
+            <img src="icons/all-icon.svg" alt="" class="icon">
+            All
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: jollof-rice-icon (reused, small) — represents "Nigerian" cuisine. -->
+            <img src="icons/jollof-rice-icon.svg" alt="" class="icon">
+            Nigerian
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: pizza-icon (reused, small) -->
+            <img src="icons/pizza-icon.svg" alt="" class="icon">
+            Pizza
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: burger-icon (reused, small) -->
+            <img src="icons/burger-icon.svg" alt="" class="icon">
+            Burger
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: shawarma-icon (reused, small) -->
+            <img src="icons/shawarma-icon.svg" alt="" class="icon">
+            Shawarma
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: suya-icon (reused, small) -->
+            <img src="icons/suya-icon.svg" alt="" class="icon">
+            Suya
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: chopsticks — small chopsticks/noodle-bowl icon representing "Chinese". ~14x14px -->
+            <img src="icons/chopsticks.svg" alt="" class="icon">
+            Chinese
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: coffee — small coffee-cup icon representing "Breakfast". ~14x14px -->
+            <img src="icons/coffee.svg" alt="" class="icon">
+            Breakfast
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: dessert — small cupcake/dessert icon representing "Desserts". ~14x14px -->
+            <img src="icons/dessert.svg" alt="" class="icon">
+            Desserts
+          </button>
+          <button class="cat-pill" type="button">
+            <!-- ICON: groceries-icon (reused, small) -->
+            <img src="icons/groceries-icon.svg" alt="" class="icon">
+            Groceries
+          </button>
+        </div>
+
+        <p class="listing-count">Showing <b>12</b> restaurants</p>
+
+        <div class="listing-grid">
+
+          <!-- Listing card 1 -->
+          <article class="listing-card">
+            <div class="listing-media">
+              <div class="status-badges">
+                <span class="status-badge status-badge--open">
+                  <span class="dot dot-live"></span>
+                  Open Now
+                </span>
+                <span class="status-badge status-badge--verified">
+                  <!-- ICON: verified — small blue checkmark-in-circle icon on the "Verified" badge. ~13x13px -->
+                  <img src="icons/verified.svg" alt="" class="icon">
+                  Verified
+                </span>
+              </div>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: listing-the-place — dim, moody dining-room photo of two guests seated at a table, warm lamp lighting. Landscape crop (~16:10). Same photo as the homepage "The Place Restaurant" card if you want to reuse it. -->
+              <img src="images/listing-the-place.jpg" alt="The Place Restaurant" class="listing-image">
+              <span class="listing-avatar listing-avatar--green">TP</span>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3 class="listing-name">The Place Restaurant</h3>
+                <span class="listing-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.8 <span class="review-count">(3,240)</span>
+                </span>
+              </div>
+              <p class="listing-cuisine">Nigerian &middot; Continental &middot; Grills</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Jollof Rice</span>
+                <span class="mini-tag">Suya</span>
+                <span class="mini-tag">Pepper Soup</span>
+              </div>
+              <div class="listing-footer">
+                <span class="listing-time">
+                  <img src="icons/clock.svg" alt="" class="icon">
+                  20&ndash;35 min
+                </span>
+                <span class="listing-fee">Free delivery</span>
+                <span class="listing-distance">
+                  <!-- ICON: pin (reused) — small pin before the distance figure. -->
+                  <img src="icons/pin.svg" alt="" class="icon">
+                  1.2 km
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Listing card 2 -->
+          <article class="listing-card">
+            <div class="listing-media">
+              <div class="status-badges">
+                <span class="status-badge status-badge--open">
+                  <span class="dot dot-live"></span>
+                  Open Now
+                </span>
+                <span class="status-badge status-badge--verified">
+                  <img src="icons/verified.svg" alt="" class="icon">
+                  Verified
+                </span>
+              </div>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: listing-chicken-republic — plated jollof rice with grilled chicken, tomatoes and lemon. Landscape (~16:10). Same photo as the homepage "Chicken Republic" card if you want to reuse it. -->
+              <img src="images/listing-chicken-republic.jpg" alt="Chicken Republic" class="listing-image">
+              <span class="listing-avatar listing-avatar--orange">CR</span>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3 class="listing-name">Chicken Republic</h3>
+                <span class="listing-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.7 <span class="review-count">(5,880)</span>
+                </span>
+              </div>
+              <p class="listing-cuisine">Nigerian &middot; Fast Food &middot; Chicken</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Jollof Rice</span>
+                <span class="mini-tag">Fried Chicken</span>
+                <span class="mini-tag">Plantain</span>
+              </div>
+              <div class="listing-footer">
+                <span class="listing-time">
+                  <img src="icons/clock.svg" alt="" class="icon">
+                  15&ndash;25 min
+                </span>
+                <span class="listing-fee">Free delivery</span>
+                <span class="listing-distance">
+                  <img src="icons/pin.svg" alt="" class="icon">
+                  0.8 km
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Listing card 3 -->
+          <article class="listing-card">
+            <div class="listing-media">
+              <div class="status-badges">
+                <span class="status-badge status-badge--open">
+                  <span class="dot dot-live"></span>
+                  Open Now
+                </span>
+                <span class="status-badge status-badge--verified">
+                  <img src="icons/verified.svg" alt="" class="icon">
+                  Verified
+                </span>
+              </div>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: listing-dominos-pizza — hand lifting a pizza slice, Coke bottle beside it on a wood board. Landscape (~16:10). Same photo as the homepage "Domino's Pizza Lagos" card if you want to reuse it. -->
+              <img src="images/listing-dominos-pizza.jpg" alt="Domino's Pizza" class="listing-image">
+              <span class="listing-avatar listing-avatar--maroon">DP</span>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3 class="listing-name">Domino's Pizza</h3>
+                <span class="listing-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.5 <span class="review-count">(2,140)</span>
+                </span>
+              </div>
+              <p class="listing-cuisine">Italian &middot; Pizza &middot; Pasta</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Pepperoni</span>
+                <span class="mini-tag">Margherita</span>
+                <span class="mini-tag">Garlic Bread</span>
+              </div>
+              <div class="listing-footer">
+                <span class="listing-time">
+                  <img src="icons/clock.svg" alt="" class="icon">
+                  25&ndash;40 min
+                </span>
+                <span class="listing-fee">&#8358;600 delivery</span>
+                <span class="listing-distance">
+                  <img src="icons/pin.svg" alt="" class="icon">
+                  2.4 km
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Promo banner — spans the full grid width, sits between row 1 and row 2 of the results -->
+          <div class="listing-promo">
+            <span class="listing-promo-icon">
+              <!-- ICON: flame (reused) — small flame icon inside the white circle on the promo banner. -->
+              <img src="icons/flame.svg" alt="" class="icon">
+            </span>
+            <div class="listing-promo-text">
+              <span class="listing-promo-title">Free Delivery on orders above &#8358;5,000</span>
+              <span class="listing-promo-sub">Valid on all partner restaurants this week &middot; No code needed</span>
+            </div>
+            <a href="#" class="btn btn-promo">Order Now</a>
+          </div>
+
+          <!-- Listing card 4 -->
+          <article class="listing-card">
+            <div class="listing-media">
+              <div class="status-badges">
+                <span class="status-badge status-badge--open">
+                  <span class="dot dot-live"></span>
+                  Open Now
+                </span>
+                <span class="status-badge status-badge--verified">
+                  <img src="icons/verified.svg" alt="" class="icon">
+                  Verified
+                </span>
+              </div>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: listing-kilimanjaro — close-up of a loaded shawarma wrap with fries and garnish. Landscape (~16:10). -->
+              <img src="images/listing-kilimanjaro.jpg" alt="Kilimanjaro" class="listing-image">
+              <span class="listing-avatar listing-avatar--blue">KL</span>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3 class="listing-name">Kilimanjaro</h3>
+                <span class="listing-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.6 <span class="review-count">(1,890)</span>
+                </span>
+              </div>
+              <p class="listing-cuisine">Nigerian &middot; Shawarma &middot; Fast Food</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Shawarma</span>
+                <span class="mini-tag">Burgers</span>
+                <span class="mini-tag">Wraps</span>
+              </div>
+              <div class="listing-footer">
+                <span class="listing-time">
+                  <img src="icons/clock.svg" alt="" class="icon">
+                  18&ndash;28 min
+                </span>
+                <span class="listing-fee">&#8358;400 delivery</span>
+                <span class="listing-distance">
+                  <img src="icons/pin.svg" alt="" class="icon">
+                  1.6 km
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Listing card 5 -->
+          <article class="listing-card">
+            <div class="listing-media">
+              <div class="status-badges">
+                <span class="status-badge status-badge--open">
+                  <span class="dot dot-live"></span>
+                  Open Now
+                </span>
+                <span class="status-badge status-badge--verified">
+                  <img src="icons/verified.svg" alt="" class="icon">
+                  Verified
+                </span>
+              </div>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: listing-mega-chicken — grilled/fried chicken pieces photo. Landscape (~16:10). -->
+              <img src="images/listing-mega-chicken.jpg" alt="Mega Chicken" class="listing-image">
+              <span class="listing-avatar listing-avatar--olive">MC</span>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3 class="listing-name">Mega Chicken</h3>
+                <span class="listing-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.4 <span class="review-count">(1,320)</span>
+                </span>
+              </div>
+              <p class="listing-cuisine">Nigerian &middot; Chicken &middot; Grills</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Grilled Chicken</span>
+                <span class="mini-tag">Fried Rice</span>
+                <span class="mini-tag">Coleslaw</span>
+              </div>
+              <div class="listing-footer">
+                <span class="listing-time">
+                  <img src="icons/clock.svg" alt="" class="icon">
+                  22&ndash;35 min
+                </span>
+                <span class="listing-fee">&#8358;500 delivery</span>
+                <span class="listing-distance">
+                  <img src="icons/pin.svg" alt="" class="icon">
+                  3.1 km
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Listing card 6 -->
+          <article class="listing-card">
+            <div class="listing-media">
+              <div class="status-badges">
+                <span class="status-badge status-badge--closed">Closed</span>
+                <span class="status-badge status-badge--verified">
+                  <img src="icons/verified.svg" alt="" class="icon">
+                  Verified
+                </span>
+              </div>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: listing-sweet-sensation — bakery spread: pastries, breakfast plate, drinks on a table. Landscape (~16:10). -->
+              <img src="images/listing-sweet-sensation.jpg" alt="Sweet Sensation" class="listing-image">
+              <span class="listing-avatar listing-avatar--pink">SS</span>
+            </div>
+            <div class="listing-body">
+              <div class="listing-title-row">
+                <h3 class="listing-name">Sweet Sensation</h3>
+                <span class="listing-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.3 <span class="review-count">(980)</span>
+                </span>
+              </div>
+              <p class="listing-cuisine">Nigerian &middot; Bakery &middot; Snacks</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Pies</span>
+                <span class="mini-tag">Pastries</span>
+                <span class="mini-tag">Snacks</span>
+              </div>
+              <div class="listing-footer">
+                <span class="listing-time">
+                  <img src="icons/clock.svg" alt="" class="icon">
+                  20&ndash;30 min
+                </span>
+                <span class="listing-fee">&#8358;350 delivery</span>
+                <span class="listing-distance">
+                  <img src="icons/pin.svg" alt="" class="icon">
+                  1.9 km
+                </span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="pagination">
+          <button class="page-btn page-btn--prev" type="button" disabled>
+            <!-- ICON: chevron-left — small back-arrow before "Previous". ~14x14px -->
+            <img src="icons/chevron-left.svg" alt="" class="icon">
+            Previous
+          </button>
+          <button class="page-btn page-btn--number page-btn--active" type="button">1</button>
+          <button class="page-btn page-btn--number" type="button">2</button>
+          <button class="page-btn page-btn--next" type="button">
+            Next
+            <!-- ICON: chevron-right (reused) — small forward-arrow after "Next". -->
+            <img src="icons/chevron-right.svg" alt="" class="icon">
+          </button>
+        </div>
+
+      </div>
+    </section>
+    </div>
+
+    <!-- ================= HOME PAGE (shown by default) ================= -->
+    <div id="page-home" class="page">
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-content">
+
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Delivering across Lagos &middot; Free on first order
+          </div>
+
+          <h1 class="hero-title">
+            Your favourite food,
+            <span class="accent">delivered fast</span>
+            to your door.
+          </h1>
+
+          <p class="hero-subtitle">
+            Order from the best restaurants and local chefs in Lagos.
+            Fresh, hot, and at your door in under 30 minutes.
+          </p>
+
+          <form class="search-bar" action="#" method="get">
+
+            <button class="search-location" type="button">
+              <!-- ICON: pin (reused) — same location marker as the header, used here for the "Lekki, Lagos" area dropdown. -->
+              <img src="icons/pin.svg" alt="" class="icon icon-pin">
+              <span>Lekki, Lagos</span>
+              <!-- ICON: chevron-down (reused) — dropdown indicator for the area selector. -->
+              <img src="icons/chevron-down.svg" alt="" class="icon icon-chevron">
+            </button>
+
+            <span class="search-divider" aria-hidden="true"></span>
+
+            <!-- ICON: search — outline magnifying glass, sits inside the search bar before the text input. ~16x16px -->
+            <img src="icons/search.svg" alt="" class="icon icon-search">
+            <input
+              class="search-input"
+              type="text"
+              name="q"
+              placeholder="Search for jollof rice, suya, shawarma..."
+            >
+
+            <button class="btn btn-primary btn-search" type="submit">
+              Search
+              <!-- ICON: arrow-right — small white arrow inside the orange "Search" button. ~16x16px -->
+              <img src="icons/arrow-right.svg" alt="" class="icon icon-arrow">
+            </button>
+
+          </form>
+
+          <div class="popular-tags">
+            <span class="popular-label">Popular:</span>
+            <a href="#" class="tag">Jollof Rice</a>
+            <a href="#" class="tag">Suya</a>
+            <a href="#" class="tag">Shawarma</a>
+            <a href="#" class="tag">Burgers</a>
+            <a href="#" class="tag">Pizza</a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-number">2,400+</span>
+              <span class="stat-label">Restaurants</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">15 min</span>
+              <span class="stat-label">Avg. Delivery</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">98%</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="hero-media">
+
+          <div class="hero-image-frame">
+            <!-- IMAGE: hero-food — the big main photo: overhead shot of jollof rice, grilled chicken wings, boiled egg and a seasoning bottle on plates. Square-ish crop (1:1), this is the largest/most important image on the page. -->
+            <img
+              src="Images/Hero food.jpeg"
+              alt="Jollof rice and grilled chicken plated on a table"
+              class="hero-image"
+            >
+
+            <div class="floating-card card-order">
+              <span class="card-order-icon">
+                <!-- ICON: scooter — delivery scooter/bike icon inside the small orange circle on the "Order on the way" card. ~18x18px -->
+                <img src="icons/scooter.svg" alt="" width="18" height="18">
+              </span>
+              <div class="card-order-text">
+                <span class="card-order-eyebrow">Order on the way</span>
+                <span class="card-order-title">Jollof Rice &amp; Chicken</span>
+                <span class="card-order-meta">
+                  <span class="dot dot-live"></span>
+                  Arriving in 12 min
+                </span>
+              </div>
+            </div>
+
+            <div class="floating-banner card-delivery">
+              <!-- ICON: arrow-left — small white arrow pointing left, inside the dark green "Free delivery on first order" pill. ~16x16px -->
+              <img src="icons/arrow-left.svg" alt="" class="icon icon-arrow-left">
+              Free delivery on first order
+            </div>
+
+            <div class="floating-card card-rating">
+              <!-- ICON: star (x5) — solid orange/gold star used for the 4.9 rating row, bottom-right card. Same icon repeated 5 times, ~13x13px each. -->
+              <div class="stars" aria-label="4.9 out of 5 stars">
+                <img src="icons/star.svg" alt="">
+                <img src="icons/star.svg" alt="">
+                <img src="icons/star.svg" alt="">
+                <img src="icons/star.svg" alt="">
+                <img src="icons/star.svg" alt="">
+              </div>
+              <span class="card-rating-number">4.9</span>
+              <span class="card-rating-label">from 12,400+ reviews</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PASTE POINT 1: Category section — goes right after Hero, before Featured -->
+    <section class="categories">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Browse by category</p>
+            <h2 class="section-title">What are you craving<br>today?</h2>
+          </div>
+          <a href="#" class="view-all-link">
+            View all categories
+            <!-- ICON: arrow-right (reused from search button) — small arrow after "View all categories". ~16x16px -->
+            <img src="icons/arrow-right.svg" alt="" class="icon">
+          </a>
+        </div>
+
+        <div class="category-grid">
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--peach">
+              <!-- ICON: jollof-rice-icon — small illustrated/emoji-style icon of a bowl of jollof rice. ~24x24px, sits on a peach circle. -->
+              <img src="icons/jollof-rice-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Jollof Rice</span>
+              <span class="category-desc">Party rice &amp; more</span>
+              <span class="category-count count--orange">340+ dishes</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--mint">
+              <!-- ICON: suya-icon — small icon of suya skewers/spice. ~24x24px, sits on a mint-green circle. -->
+              <img src="icons/suya-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Suya</span>
+              <span class="category-desc">Grilled &amp; spiced</span>
+              <span class="category-count count--gray">120+ places</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--tan">
+              <!-- ICON: shawarma-icon — small icon of a wrapped shawarma. ~24x24px, sits on a tan/beige circle. -->
+              <img src="icons/shawarma-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Shawarma</span>
+              <span class="category-desc">Wraps &amp; rolls</span>
+              <span class="category-count count--olive">210+ spots</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--peach">
+              <!-- ICON: pizza-icon — small icon of a pizza slice. ~24x24px, sits on a peach circle. -->
+              <img src="icons/pizza-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Pizza</span>
+              <span class="category-desc">Wood-fired &amp; more</span>
+              <span class="category-count count--red">180+ options</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--lavender">
+              <!-- ICON: burger-icon — small icon of a burger. ~24x24px, sits on a lavender/purple-tint circle. -->
+              <img src="icons/burger-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Burgers</span>
+              <span class="category-desc">Smash &amp; gourmet</span>
+              <span class="category-count count--purple">260+ joints</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--pinkred">
+              <!-- ICON: fried-rice-icon — small icon of a bowl of fried rice. ~24x24px, sits on a red/pink circle. -->
+              <img src="icons/fried-rice-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Fried Rice</span>
+              <span class="category-desc">Nigerian style</span>
+              <span class="category-count count--blue">290+ dishes</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--green">
+              <!-- ICON: groceries-icon — small icon of a vegetable/grocery item (e.g. lettuce). ~24x24px, sits on a green circle. -->
+              <img src="icons/groceries-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Groceries</span>
+              <span class="category-desc">Fresh &amp; delivered</span>
+              <span class="category-count count--green">80+ stores</span>
+            </span>
+          </a>
+
+          <a href="#" class="category-card">
+            <span class="category-icon category-icon--pink">
+              <!-- ICON: drinks-icon — small icon of a cold drink/cup with straw. ~24x24px, sits on a pink circle. -->
+              <img src="icons/drinks-icon.svg" alt="">
+            </span>
+            <span class="category-text">
+              <span class="category-name">Drinks</span>
+              <span class="category-desc">Cold &amp; refreshing</span>
+              <span class="category-count count--pink">150+ items</span>
+            </span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- End Paste Point 1 -->
+
+    <!-- PASTE POINT 2: Featured restaurants section — goes right after Categories, this is the last section -->
+    <section class="featured">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured picks</p>
+            <h2 class="section-title">Top restaurants<br>near you</h2>
+          </div>
+
+          <div class="filter-pills">
+            <button class="filter-pill is-active" type="button">All</button>
+            <button class="filter-pill" type="button">Nigerian</button>
+            <button class="filter-pill" type="button">Fast Food</button>
+            <button class="filter-pill" type="button">Pizza</button>
+            <button class="filter-pill" type="button">Burgers</button>
+          </div>
+        </div>
+
+        <div class="restaurant-grid">
+
+          <!-- Restaurant card 1 -->
+          <article class="restaurant-card">
+            <div class="restaurant-media">
+              <span class="restaurant-badge badge--popular">Most Popular</span>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <!-- ICON: heart — outline heart icon, top-right of every restaurant photo (save/favorite toggle). ~16x16px -->
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: restaurant-chicken-republic — plated Nigerian jollof rice with grilled chicken, tomatoes and lemon, shot from a slight angle. Landscape crop (~3:2). -->
+              <img src="Images/Jollof.jpeg" alt="Chicken Republic" class="restaurant-image">
+              <span class="restaurant-time">
+                <!-- ICON: clock — small outline clock icon inside the dark time pill on every restaurant photo. ~14x14px -->
+                <img src="icons/clock.svg" alt="" class="icon">
+                15–25 min
+              </span>
+            </div>
+            <div class="restaurant-body">
+              <div class="restaurant-title-row">
+                <h3 class="restaurant-name">Chicken Republic</h3>
+                <span class="restaurant-rating">
+                  <!-- ICON: star (reused) — single small solid star before each restaurant's rating number. -->
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.8 <span class="review-count">(2,340)</span>
+                </span>
+              </div>
+              <p class="restaurant-cuisine">Nigerian &middot; Fast Food &middot; Chicken</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Jollof Rice</span>
+                <span class="mini-tag">Chicken</span>
+                <span class="mini-tag">Fried Rice</span>
+              </div>
+              <div class="restaurant-footer">
+                <div class="delivery-price">
+                  <span class="delivery-fee">Free delivery</span>
+                  <span class="delivery-min">Min <s>&#8358;2,000</s></span>
+                </div>
+                <a href="#" class="btn btn-order">
+                  Order now
+                  <!-- ICON: chevron-right — small arrow inside every "Order now" button. ~14x14px -->
+                  <img src="icons/chevron-right.svg" alt="" class="icon">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant card 2 -->
+          <article class="restaurant-card">
+            <div class="restaurant-media">
+              <span class="restaurant-badge badge--top-rated">Top Rated</span>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: restaurant-the-place — dim, moody dining-room photo of two guests seated at a table, warm lamp lighting. Landscape crop (~3:2). -->
+              <img src="Images/Photo of two.jpeg" alt="The Place Restaurant" class="restaurant-image">
+              <span class="restaurant-time">
+                <img src="icons/clock.svg" alt="" class="icon">
+                20–35 min
+              </span>
+            </div>
+            <div class="restaurant-body">
+              <div class="restaurant-title-row">
+                <h3 class="restaurant-name">The Place Restaurant</h3>
+                <span class="restaurant-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.7 <span class="review-count">(1,890)</span>
+                </span>
+              </div>
+              <p class="restaurant-cuisine">Nigerian &middot; Continental &middot; Grills</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Suya</span>
+                <span class="mini-tag">Grills</span>
+                <span class="mini-tag">Pepper Soup</span>
+              </div>
+              <div class="restaurant-footer">
+                <div class="delivery-price">
+                  <span class="delivery-fee">&#8358;500 delivery</span>
+                  <span class="delivery-min">Min <s>&#8358;3,500</s></span>
+                </div>
+                <a href="#" class="btn btn-order">
+                  Order now
+                  <img src="icons/chevron-right.svg" alt="" class="icon">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant card 3 -->
+          <article class="restaurant-card">
+            <div class="restaurant-media">
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: restaurant-kilimanjaro — close-up of a loaded shawarma wrap with fries, tomatoes and herb garnish. Landscape crop (~3:2). No badge on this card. -->
+              <img src="Images/Shawama.jpeg" alt="Kilimanjaro" class="restaurant-image">
+              <span class="restaurant-time">
+                <img src="icons/clock.svg" alt="" class="icon">
+                18–28 min
+              </span>
+            </div>
+            <div class="restaurant-body">
+              <div class="restaurant-title-row">
+                <h3 class="restaurant-name">Kilimanjaro</h3>
+                <span class="restaurant-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.6 <span class="review-count">(1,250)</span>
+                </span>
+              </div>
+              <p class="restaurant-cuisine">Nigerian &middot; Shawarma &middot; Wraps</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Shawarma</span>
+                <span class="mini-tag">Burgers</span>
+                <span class="mini-tag">Wraps</span>
+              </div>
+              <div class="restaurant-footer">
+                <div class="delivery-price">
+                  <span class="delivery-fee">&#8358;400 delivery</span>
+                  <span class="delivery-min">Min <s>&#8358;1,500</s></span>
+                </div>
+                <a href="#" class="btn btn-order">
+                  Order now
+                  <img src="icons/chevron-right.svg" alt="" class="icon">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Restaurant card 4 -->
+          <article class="restaurant-card">
+            <div class="restaurant-media">
+              <span class="restaurant-badge badge--new">New</span>
+              <button class="favorite-btn" type="button" aria-label="Save to favorites">
+                <img src="icons/heart.svg" alt="" class="icon">
+              </button>
+              <!-- IMAGE: restaurant-dominos-pizza — overhead shot of a hand lifting a fresh pizza slice, a bottle of Coke beside it on a wood board. Landscape crop (~3:2). -->
+              <img src="Images/Pizza.jpeg" alt="Domino's Pizza Lagos" class="restaurant-image">
+              <span class="restaurant-time">
+                <img src="icons/clock.svg" alt="" class="icon">
+                25–40 min
+              </span>
+            </div>
+            <div class="restaurant-body">
+              <div class="restaurant-title-row">
+                <h3 class="restaurant-name">Domino's Pizza Lagos</h3>
+                <span class="restaurant-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.5 <span class="review-count">(980)</span>
+                </span>
+              </div>
+              <p class="restaurant-cuisine">Italian &middot; Pizza &middot; Fast Food</p>
+              <div class="restaurant-tags">
+                <span class="mini-tag">Pizza</span>
+                <span class="mini-tag">Pasta</span>
+                <span class="mini-tag">Sides</span>
+              </div>
+              <div class="restaurant-footer">
+                <div class="delivery-price">
+                  <span class="delivery-fee">&#8358;600 delivery</span>
+                  <span class="delivery-min">Min <s>&#8358;4,000</s></span>
+                </div>
+                <a href="#" class="btn btn-order">
+                  Order now
+                  <img src="icons/chevron-right.svg" alt="" class="icon">
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- End Paste Point 2 -->
+
+    <!-- PASTE POINT 3: Trending / Most Ordered section — goes right after Featured Restaurants -->
+    <section class="trending">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow--flame">
+              <!-- ICON: flame — small orange flame icon before "TRENDING NOW". ~14x14px -->
+              <img src="icons/flame.svg" alt="" class="icon">
+              Trending now
+            </p>
+            <h2 class="section-title">Most ordered<br>this week</h2>
+          </div>
+        </div>
+
+        <div class="product-grid">
+
+          <!-- Product card 1 -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge badge--trending">
+                <img src="icons/flame.svg" alt="" class="icon">
+                Trending
+              </span>
+              <!-- IMAGE: product-jollof-chicken — jollof rice with grilled chicken wings, tomatoes and lemon on a wooden board. Landscape (~4:3). -->
+              <img src="Images/Jollof.jpeg" alt="Party Jollof Rice + Chicken" class="product-image">
+              <button class="add-btn" type="button" aria-label="Add to cart">
+                <!-- ICON: plus — simple plus sign inside the white circle button on every product photo. ~16x16px -->
+                <img src="icons/plus.svg" alt="" class="icon">
+              </button>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3 class="product-name">Party Jollof Rice + Chicken</h3>
+                <span class="product-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.9
+                </span>
+              </div>
+              <p class="product-meta">Chicken Republic &middot; 2.4k orders</p>
+              <div class="product-price-row">
+                <span class="product-price">&#8358;3,800</span>
+                <span class="product-price-old"><s>&#8358;4,500</s></span>
+                <span class="product-discount">16% off</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product card 2 -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge badge--spicy">
+                <!-- ICON: pepper — small chili pepper icon inside the "Spicy" badge. ~13x13px -->
+                <img src="icons/pepper.svg" alt="" class="icon">
+                Spicy
+              </span>
+              <!-- IMAGE: product-suya-platter — grilled suya beef skewers with tomatoes and onions on a metal tray. Landscape (~4:3). -->
+              <img src="Images/suya.jpeg" alt="Spicy Suya Platter" class="product-image">
+              <button class="add-btn" type="button" aria-label="Add to cart">
+                <img src="icons/plus.svg" alt="" class="icon">
+              </button>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3 class="product-name">Spicy Suya Platter</h3>
+                <span class="product-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.8
+                </span>
+              </div>
+              <p class="product-meta">The Place Restaurant &middot; 1.8k orders</p>
+              <div class="product-price-row">
+                <span class="product-price">&#8358;4,200</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product card 3 -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge badge--bestseller">
+                <img src="icons/star.svg" alt="" class="icon">
+                Best Seller
+              </span>
+              <!-- IMAGE: product-chicken-shawarma — assorted shawarma wraps cut in half, arranged on a wooden board. Landscape (~4:3). -->
+              <img src="Images/Shawama.jpeg" alt="Chicken Shawarma Special" class="product-image">
+              <button class="add-btn" type="button" aria-label="Add to cart">
+                <img src="icons/plus.svg" alt="" class="icon">
+              </button>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3 class="product-name">Chicken Shawarma Special</h3>
+                <span class="product-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.7
+                </span>
+              </div>
+              <p class="product-meta">Kilimanjaro &middot; 3.1k orders</p>
+              <div class="product-price-row">
+                <span class="product-price">&#8358;2,500</span>
+                <span class="product-price-old"><s>&#8358;3,000</s></span>
+                <span class="product-discount">17% off</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product card 4 -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge badge--new-blue">New</span>
+              <!-- IMAGE: product-beef-burger — gourmet beef burger with lettuce, close-up, blurred shop background. Landscape (~4:3). -->
+              <img src="images/product-beef-burger.jpg" alt="Gourmet Beef Burger" class="product-image">
+              <button class="add-btn" type="button" aria-label="Add to cart">
+                <img src="icons/plus.svg" alt="" class="icon">
+              </button>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3 class="product-name">Gourmet Beef Burger</h3>
+                <span class="product-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.6
+                </span>
+              </div>
+              <p class="product-meta">BurgerFuel Lagos &middot; 980 orders</p>
+              <div class="product-price-row">
+                <span class="product-price">&#8358;3,200</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product card 5 -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge badge--fanfave">
+                <!-- ICON: heart-outline — small heart icon inside the "Fan Fave" badge (reuses the footer/header heart style but tiny). ~13x13px -->
+                <img src="icons/heart.svg" alt="" class="icon">
+                Fan Fave
+              </span>
+              <!-- IMAGE: product-margherita-pizza — hand lifting a pizza slice from a wood board, bottle of Coke beside it. Landscape (~4:3). -->
+              <img src="Images/Pizza.jpeg" alt="Margherita Pizza (Large)" class="product-image">
+              <button class="add-btn" type="button" aria-label="Add to cart">
+                <img src="icons/plus.svg" alt="" class="icon">
+              </button>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3 class="product-name">Margherita Pizza (Large)</h3>
+                <span class="product-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.5
+                </span>
+              </div>
+              <p class="product-meta">Domino's Lagos &middot; 1.2k orders</p>
+              <div class="product-price-row">
+                <span class="product-price">&#8358;5,500</span>
+                <span class="product-price-old"><s>&#8358;6,500</s></span>
+                <span class="product-discount">15% off</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product card 6 -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge badge--homestyle">
+                <!-- ICON: house — small house/home icon inside the "Home Style" badge. ~13x13px -->
+                <img src="icons/house.svg" alt="" class="icon">
+                Home Style
+              </span>
+              <!-- IMAGE: product-egusi-soup — egusi soup with assorted meat and pounded yam in a dark bowl, overhead shot. Landscape (~4:3). -->
+              <img src="images/product-egusi-soup.jpg" alt="Egusi Soup + Pounded Yam" class="product-image">
+              <button class="add-btn" type="button" aria-label="Add to cart">
+                <img src="icons/plus.svg" alt="" class="icon">
+              </button>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3 class="product-name">Egusi Soup + Pounded Yam</h3>
+                <span class="product-rating">
+                  <img src="icons/star.svg" alt="" class="icon">
+                  4.9
+                </span>
+              </div>
+              <p class="product-meta">Mama Titi Kitchen &middot; 560 orders</p>
+              <div class="product-price-row">
+                <span class="product-price">&#8358;4,800</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- End Paste Point 3 -->
+
+    <!-- PASTE POINT 4: Special Offers section — goes right after Trending -->
+    <section class="offers">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Limited time</p>
+            <h2 class="section-title">Special offers &amp;<br>deals for you</h2>
+          </div>
+          <a href="#" class="view-all-link">
+            See all offers
+            <img src="icons/arrow-right.svg" alt="" class="icon">
+          </a>
+        </div>
+
+        <div class="offer-grid">
+
+          <!-- Offer card 1 -->
+          <div class="offer-card offer-card--orange">
+            <!-- IMAGE (background): offer-bg-orange.jpg — a food/table photo (e.g. jollof rice close-up). It sits BEHIND the orange color tint, defined in style.css (search "offer-card--orange"). Just place a file named exactly "offer-bg-orange.jpg" inside your images/ folder — no code edit needed. Landscape, at least 700x500px. -->
+            <div class="offer-top">
+              <span class="offer-tag">
+                <!-- ICON: tag — small price-tag outline icon before each offer's top label. ~12x12px -->
+                <img src="icons/tag.svg" alt="" class="icon">
+                New customers only
+              </span>
+              <span class="offer-percent">50%</span>
+            </div>
+            <h3 class="offer-title">50% Off First Order</h3>
+            <p class="offer-desc">Use code VELORA50 at checkout. Valid on orders above &#8358;3,000.</p>
+            <div class="offer-countdown">
+              <!-- ICON: clock (reused) — small clock icon before "Ends in:" on every offer card. -->
+              <img src="icons/clock.svg" alt="" class="icon">
+              Ends in:
+              <span class="countdown-unit">05<i>h</i></span>:
+              <span class="countdown-unit">19<i>m</i></span>:
+              <span class="countdown-unit">49<i>s</i></span>
+            </div>
+            <div class="offer-footer">
+              <span class="offer-code">VELORA50 <b>Copy</b></span>
+              <a href="#" class="btn btn-claim">
+                Claim offer
+                <img src="icons/arrow-right.svg" alt="" class="icon">
+              </a>
+            </div>
+          </div>
+
+          <!-- Offer card 2 -->
+          <div class="offer-card offer-card--darkgreen">
+            <!-- IMAGE (background): offer-bg-darkgreen.jpg — a food/delivery photo (e.g. a scooter or packed delivery bags). Sits behind the dark green tint, defined in style.css (search "offer-card--darkgreen"). Name the file exactly "offer-bg-darkgreen.jpg" in images/ — no code edit needed. Landscape, at least 700x500px. -->
+            <div class="offer-top">
+              <span class="offer-tag">
+                <img src="icons/tag.svg" alt="" class="icon">
+                All restaurants
+              </span>
+              <span class="offer-percent offer-percent--strike"><s>NO</s> fee</span>
+            </div>
+            <h3 class="offer-title">Free Delivery Weekend</h3>
+            <p class="offer-desc">No delivery fees all weekend. Order as much as you want!</p>
+            <div class="offer-countdown">
+              <img src="icons/clock.svg" alt="" class="icon">
+              Ends in:
+              <span class="countdown-unit">12<i>h</i></span>:
+              <span class="countdown-unit">19<i>m</i></span>:
+              <span class="countdown-unit">49<i>s</i></span>
+            </div>
+            <div class="offer-footer">
+              <span class="offer-code">FREEDEL <b>Copy</b></span>
+              <a href="#" class="btn btn-claim">
+                Claim offer
+                <img src="icons/arrow-right.svg" alt="" class="icon">
+              </a>
+            </div>
+          </div>
+
+          <!-- Offer card 3 -->
+          <div class="offer-card offer-card--green">
+            <!-- IMAGE (background): offer-bg-green.jpg — a fresh produce/grocery photo (e.g. vegetables). Sits behind the green tint, defined in style.css (search "offer-card--green"). Name the file exactly "offer-bg-green.jpg" in images/ — no code edit needed. Landscape, at least 700x500px. -->
+            <div class="offer-top">
+              <span class="offer-tag">
+                <img src="icons/tag.svg" alt="" class="icon">
+                Minimum spend &#8358;5,000
+              </span>
+              <span class="offer-percent">20%</span>
+            </div>
+            <h3 class="offer-title">20% Off Groceries</h3>
+            <p class="offer-desc">Stock up on fresh essentials and save on every grocery order.</p>
+            <div class="offer-countdown">
+              <img src="icons/clock.svg" alt="" class="icon">
+              Ends in:
+              <span class="countdown-unit">24<i>h</i></span>:
+              <span class="countdown-unit">19<i>m</i></span>:
+              <span class="countdown-unit">49<i>s</i></span>
+            </div>
+            <div class="offer-footer">
+              <span class="offer-code">GROCERY20 <b>Copy</b></span>
+              <a href="#" class="btn btn-claim">
+                Claim offer
+                <img src="icons/arrow-right.svg" alt="" class="icon">
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- End Paste Point 4 -->
+
+    <!-- PASTE POINT 5: Why Velora feature-grid section — goes right after Offers -->
+    <section class="why">
+      <div class="container">
+
+        <div class="why-heading">
+          <p class="eyebrow eyebrow--center">Why Velora</p>
+          <h2 class="section-title section-title--center">Built for Lagos.<br>Designed for you.</h2>
+          <p class="why-subtitle">We obsess over every detail of your food delivery experience — from discovery to the last mile.</p>
+        </div>
+
+        <div class="feature-grid">
+
+          <div class="feature-card">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--orange">
+                <!-- ICON: lightning — small bolt/lightning icon. ~20x20px, on a peach circle. -->
+                <img src="icons/lightning.svg" alt="" class="icon">
+              </span>
+              <span class="feature-stat feature-stat--orange">&lt; 30 min<small>avg. delivery</small></span>
+            </div>
+            <h3 class="feature-title">Lightning Fast Delivery</h3>
+            <p class="feature-desc">Our network of 800+ delivery partners means your food arrives hot in under 30 minutes, guaranteed.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--green">
+                <!-- ICON: shield — small shield/check icon. ~20x20px, on a mint circle. -->
+                <img src="icons/shield.svg" alt="" class="icon">
+              </span>
+              <span class="feature-stat feature-stat--darkgreen">256-bit<small>encryption</small></span>
+            </div>
+            <h3 class="feature-title">Safe &amp; Secure Payments</h3>
+            <p class="feature-desc">Pay with cards, bank transfer, or USSD. Every transaction is encrypted and protected.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--peach">
+                <!-- ICON: utensils — small fork-and-knife icon. ~20x20px, on a peach circle. -->
+                <img src="icons/utensils.svg" alt="" class="icon">
+              </span>
+              <span class="feature-stat feature-stat--olive">2,400+<small>vetted places</small></span>
+            </div>
+            <h3 class="feature-title">Curated Restaurant Quality</h3>
+            <p class="feature-desc">We vet every partner restaurant for hygiene, quality, and consistency before they join Velora.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--lavender">
+                <!-- ICON: headset — small headphones/support icon. ~20x20px, on a lavender circle. -->
+                <img src="icons/headset.svg" alt="" class="icon">
+              </span>
+              <span class="feature-stat feature-stat--purple">24/7<small>live support</small></span>
+            </div>
+            <h3 class="feature-title">24/7 Customer Support</h3>
+            <p class="feature-desc">Real humans available around the clock. Chat, call, or WhatsApp us anytime — we're always here.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--blue">
+                <!-- ICON: pin (reused style) — small location-pin icon. ~20x20px, on a light blue circle. -->
+                <img src="icons/pin.svg" alt="" class="icon">
+              </span>
+              <span class="feature-stat feature-stat--blue">Live<small>GPS tracking</small></span>
+            </div>
+            <h3 class="feature-title">Real-time Order Tracking</h3>
+            <p class="feature-desc">Watch your order move from restaurant to your door on a live map. No guessing, ever.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--mint">
+                <!-- ICON: leaf — small leaf/eco icon. ~20x20px, on a mint circle. -->
+                <img src="icons/leaf.svg" alt="" class="icon">
+              </span>
+              <span class="feature-stat feature-stat--green">100%<small>eco packaging</small></span>
+            </div>
+            <h3 class="feature-title">Eco-Friendly Packaging</h3>
+            <p class="feature-desc">Our partner restaurants use biodegradable packaging. Order guilt-free and help protect the planet.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <!-- End Paste Point 5 -->
+
+    <!-- PASTE POINT 6: Testimonials section (dark) — goes right after Why Velora -->
+    <section class="testimonials">
+      <div class="container">
+
+        <div class="section-heading section-heading--dark">
+          <div>
+            <p class="eyebrow">Testimonials</p>
+            <h2 class="section-title section-title--white">Lagosians love<br>Velora.</h2>
+          </div>
+          <div class="testimonial-stats">
+            <div class="stat stat--dark">
+              <span class="stat-number stat-number--white">4.9/5</span>
+              <span class="stat-label stat-label--dark">Average rating</span>
+            </div>
+            <div class="stat stat--dark">
+              <span class="stat-number stat-number--white">98%</span>
+              <span class="stat-label stat-label--dark">Order accuracy</span>
+            </div>
+            <div class="stat stat--dark">
+              <span class="stat-number stat-number--white">47k+</span>
+              <span class="stat-label stat-label--dark">Reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-grid">
+
+          <!-- Testimonial 1 (featured, orange) -->
+          <figure class="testimonial-card testimonial-card--orange">
+            <!-- ICON: quote — large decorative quotation-mark icon top-left of every testimonial card. ~24x24px -->
+            <img src="icons/quote.svg" alt="" class="quote-icon">
+            <div class="stars">
+              <img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt="">
+            </div>
+            <blockquote class="testimonial-quote">"Velora has completely changed how I eat during work hours. Jollof rice from Chicken Republic in 20 minutes flat? I've never looked back. The tracking feature is so satisfying to watch!"</blockquote>
+            <figcaption class="testimonial-footer">
+              <!-- IMAGE: avatar-amaka — small circular headshot photo. ~44x44px. -->
+              <img src="images/avatar-amaka.jpg" alt="" class="avatar">
+              <div class="testimonial-person">
+                <span class="person-name">Amaka Okonkwo</span>
+                <span class="person-role">Accountant, VI</span>
+              </div>
+              <div class="testimonial-order">
+                <span class="order-item">Ordered: Party Jollof Rice</span>
+                <span class="order-time">2 days ago</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Testimonial 2 -->
+          <figure class="testimonial-card">
+            <img src="icons/quote.svg" alt="" class="quote-icon">
+            <div class="stars">
+              <img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt="">
+            </div>
+            <blockquote class="testimonial-quote">"As someone who codes all day, I can't stress enough how much Velora saves me. The search is fast, checkout is smooth, and the delivery guys are always professional. 10/10 every time."</blockquote>
+            <figcaption class="testimonial-footer">
+              <!-- IMAGE: avatar-chukwuemeka — small circular headshot photo. ~44x44px. -->
+              <img src="images/avatar-chukwuemeka.jpg" alt="" class="avatar">
+              <div class="testimonial-person">
+                <span class="person-name">Chukwuemeka Eze</span>
+                <span class="person-role">Software Engineer, Lekki</span>
+              </div>
+              <div class="testimonial-order">
+                <span class="order-item">Ordered: Suya Platter + Drinks</span>
+                <span class="order-time">1 week ago</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Testimonial 3 -->
+          <figure class="testimonial-card">
+            <img src="icons/quote.svg" alt="" class="quote-icon">
+            <div class="stars">
+              <img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt="">
+            </div>
+            <blockquote class="testimonial-quote">"I discovered so many new local restaurants through Velora that I never knew existed. The 'Near You' section is brilliant. My team now orders through Velora for all our lunch meetings."</blockquote>
+            <figcaption class="testimonial-footer">
+              <!-- IMAGE: avatar-fatima — small circular headshot photo. ~44x44px. -->
+              <img src="images/avatar-fatima.jpg" alt="" class="avatar">
+              <div class="testimonial-person">
+                <span class="person-name">Fatima Al-Hassan</span>
+                <span class="person-role">Marketing Lead, Ikeja</span>
+              </div>
+              <div class="testimonial-order">
+                <span class="order-item">Ordered: Egusi Soup + Eba</span>
+                <span class="order-time">3 days ago</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Testimonial 4 -->
+          <figure class="testimonial-card">
+            <img src="icons/quote.svg" alt="" class="quote-icon">
+            <div class="stars">
+              <img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt="">
+            </div>
+            <blockquote class="testimonial-quote">"I tried 4 different food apps before Velora. Nothing comes close. The offers are actually real discounts, the support team is responsive, and food always arrives hot. This is the standard."</blockquote>
+            <figcaption class="testimonial-footer">
+              <!-- IMAGE: avatar-taiwo — small circular headshot photo. ~44x44px. -->
+              <img src="images/avatar-taiwo.jpg" alt="" class="avatar">
+              <div class="testimonial-person">
+                <span class="person-name">Taiwo Adeyemi</span>
+                <span class="person-role">Entrepreneur, Surulere</span>
+              </div>
+              <div class="testimonial-order">
+                <span class="order-item">Ordered: Chicken Shawarma</span>
+                <span class="order-time">5 days ago</span>
+              </div>
+            </figcaption>
+          </figure>
+
+        </div>
+
+        <div class="carousel-dots">
+          <span class="dot-nav is-active"></span>
+          <span class="dot-nav"></span>
+          <span class="dot-nav"></span>
+          <span class="dot-nav"></span>
+        </div>
+
+      </div>
+    </section>
+    <!-- End Paste Point 6 -->
+
+    <!-- PASTE POINT 7: App Download CTA section — goes right after Testimonials, this is the last section inside <main> -->
+    <section class="app-cta">
+      <div class="container">
+        <div class="app-cta-panel">
+
+          <div class="app-cta-content">
+            <div class="app-cta-badge">
+              <span class="dot"></span>
+              Available on iOS &amp; Android
+            </div>
+
+            <h2 class="app-cta-title">
+              Order faster<br>
+              with the<br>
+              <span class="accent-green">Velora app.</span>
+            </h2>
+
+            <p class="app-cta-subtitle">Track your order in real time, save favourites, get exclusive app-only deals, and reorder in one tap.</p>
+
+            <div class="store-buttons">
+              <a href="#" class="store-btn">
+                <!-- ICON: apple — Apple logo mark on the "Download on the App Store" button. ~20x20px -->
+                <img src="icons/apple.svg" alt="" class="icon">
+                <span class="store-btn-text">
+                  <small>Download on the</small>
+                  App Store
+                </span>
+              </a>
+              <a href="#" class="store-btn">
+                <!-- ICON: google-play — Google Play triangle/play mark on the "Get it on Google Play" button. ~20x20px -->
+                <img src="icons/google-play.svg" alt="" class="icon">
+                <span class="store-btn-text">
+                  <small>Get it on</small>
+                  Google Play
+                </span>
+              </a>
+            </div>
+
+            <div class="app-stats-row">
+              <div class="stat stat--onGreen">
+                <span class="stat-number stat-number--white">4.8&#9733;</span>
+                <span class="stat-label stat-label--onGreen">App Store rating</span>
+              </div>
+              <div class="stat stat--onGreen">
+                <span class="stat-number stat-number--white">500k+</span>
+                <span class="stat-label stat-label--onGreen">Downloads</span>
+              </div>
+              <div class="stat stat--onGreen">
+                <span class="stat-number stat-number--white">98%</span>
+                <span class="stat-label stat-label--onGreen">Crash-free sessions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="app-cta-media">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-statusbar">
+                <span>9:41</span>
+                <!-- ICON: signal-bars — tiny signal/battery glyph in the phone status bar. ~20x10px -->
+                <img src="icons/signal-bars.svg" alt="" class="icon">
+              </div>
+              <div class="phone-screen">
+                <div class="phone-toprow">
+                  <span class="phone-delivering">
+                    Delivering to<br><b>Lekki Phase 1</b>
+                    <!-- ICON: home-emoji — small house emoji/icon next to "Lekki Phase 1". ~14x14px -->
+                    <img src="icons/home-pin.svg" alt="" class="icon">
+                  </span>
+                  <span class="phone-logo-dot">
+                    <img src="images/logo-icon.svg" alt="" width="14" height="14">
+                  </span>
+                </div>
+                <div class="phone-search">
+                  <img src="icons/search.svg" alt="" class="icon">
+                  Search food or restaurants...
+                </div>
+                <div class="phone-cats">
+                  <!-- ICON: jollof-rice-icon (reused, small) -->
+                  <span class="phone-cat"><img src="icons/jollof-rice-icon.svg" alt=""></span>
+                  <!-- ICON: suya-icon (reused, small) -->
+                  <span class="phone-cat"><img src="icons/suya-icon.svg" alt=""></span>
+                  <!-- ICON: shawarma-icon (reused, small) -->
+                  <span class="phone-cat"><img src="icons/shawarma-icon.svg" alt=""></span>
+                  <!-- ICON: pizza-icon (reused, small) -->
+                  <span class="phone-cat"><img src="icons/pizza-icon.svg" alt=""></span>
+                </div>
+                <div class="phone-food-card">
+                  <!-- IMAGE: phone-jollof-food — small square thumbnail of jollof rice inside the phone mockup card. ~1:1 -->
+                  <img src="images/phone-jollof-food.jpg" alt="" class="phone-food-image">
+                  <div class="phone-food-body">
+                    <span class="phone-food-name">Chicken Republic</span>
+                    <span class="phone-food-meta">
+                      <img src="icons/star.svg" alt="" class="icon">
+                      4.8 &middot; 20 min
+                      <b class="phone-food-free">Free delivery</b>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- End Paste Point 7 -->
+
+    </div>
+    <!-- ================= END HOME PAGE ================= -->
+
+  </main>
+
+  <!-- PASTE POINT 8: Footer — goes right after </main>, before </body> -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">
+            <img src="images/logo-icon.svg" alt="" width="20" height="20">
+          </span>
+          <span class="logo-text logo-text--white">Velora</span>
+        </a>
+        <p class="footer-desc">Lagos' most trusted food delivery platform. Bringing the best restaurants to your door — fast, fresh, and flawlessly.</p>
+
+        <ul class="footer-contact">
+          <li>
+            <!-- ICON: pin (reused) — small location pin before the street address. -->
+            <img src="icons/pin.svg" alt="" class="icon">
+            1A Admiralty Way, Lekki Phase 1, Lagos
+          </li>
+          <li>
+            <!-- ICON: phone — small outline phone-receiver icon before the phone number. ~14x14px -->
+            <img src="icons/phone.svg" alt="" class="icon">
+            +234 800 835 6724
+          </li>
+          <li>
+            <!-- ICON: mail — small outline envelope icon before the email address. ~14x14px -->
+            <img src="icons/mail.svg" alt="" class="icon">
+            hello@velora.ng
+          </li>
+        </ul>
+
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Twitter">
+            <!-- ICON: twitter — bird/X logo, inside a dark circle button. ~16x16px -->
+            <img src="icons/twitter.svg" alt="" class="icon">
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <!-- ICON: instagram — Instagram camera logo, inside a dark circle button. ~16x16px -->
+            <img src="icons/instagram.svg" alt="" class="icon">
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <!-- ICON: facebook — Facebook "f" logo, inside a dark circle button. ~16x16px -->
+            <img src="icons/facebook.svg" alt="" class="icon">
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <!-- ICON: youtube — YouTube play logo, inside a dark circle button. ~16x16px -->
+            <img src="icons/youtube.svg" alt="" class="icon">
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-col">
+        <p class="footer-col-title">Company</p>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Press</a>
+        <a href="#">Investor Relations</a>
+      </nav>
+
+      <nav class="footer-col">
+        <p class="footer-col-title">For Restaurants</p>
+        <a href="#">Partner With Us</a>
+        <a href="#">Restaurant Portal</a>
+        <a href="#">Success Stories</a>
+        <a href="#">Marketing Tools</a>
+      </nav>
+
+      <nav class="footer-col">
+        <p class="footer-col-title">Support</p>
+        <a href="#">Help Centre</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Live Chat</a>
+        <a href="#">Order Issues</a>
+        <a href="#">Refund Policy</a>
+      </nav>
+
+      <nav class="footer-col">
+        <p class="footer-col-title">Legal</p>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Accessibility</a>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 Velora Technologies Ltd. All rights reserved. RC 1234567</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+          <span class="status-pill">
+            <span class="status-dot"></span>
+            All systems operational
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- End Paste Point 8 -->
+
+</body>
+</html>
